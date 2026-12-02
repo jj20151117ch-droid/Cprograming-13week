@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="C프로그래밍 13주차실습/C프로그래밍 13주차실습.vcxproj" />
+</Solution>
